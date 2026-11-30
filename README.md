@@ -1,30 +1,72 @@
 # Kreatif — agency website
 
-A static, single-page website for the Kreatif marketing agency. Plain HTML, CSS and JavaScript with no build step.
+The Kreatif website, recreated from the original Wix site
+(kreatifsocials.wixsite.com/kreatif) as a fast static site built for search engines.
+Plain HTML, CSS and JavaScript: no framework, and any static host can serve it.
 
-## Files
+## Pages
 
-- `index.html`: page content and structure
-- `styles.css`: all styling, including responsive breakpoints
-- `script.js`: mobile menu, scroll animations, stat counters, testimonial carousel and contact form
-- `assets/favicon.svg`: browser tab icon
+| URL           | File                  |
+| ------------- | --------------------- |
+| `/`           | `index.html`          |
+| `/services/`  | `services/index.html` |
+| `/about/`     | `about/index.html`    |
+| `/team/`      | `team/index.html`     |
+| (missing page)| `404.html`            |
+
+## Editing content
+
+All pages are generated from **`tools/build.py`**, which holds the shared header and footer, the
+page text, titles, descriptions and structured data. Edit the text there, then run:
+
+```bash
+python3 tools/build.py .
+```
+
+Styling lives in `css/style.css`, and the mobile menu and hero video logic in `js/main.js`.
+
+## Before going live: set the domain
+
+The site uses `https://example.com` as a placeholder in canonical URLs, social-share tags,
+structured data, `robots.txt` and `sitemap.xml`. Replace it with the real domain everywhere:
+
+```bash
+grep -rl "https://example.com" --include='*.html' --include='*.py' --include='*.txt' --include='*.xml' . \
+  | xargs sed -i 's#https://example.com#https://www.your-domain.cz#g'
+```
+
+## What was done for SEO
+
+- **Speed** (a Google ranking factor): no Wix runtime, self-hosted fonts, WebP images in
+  multiple sizes, and the hero video compressed from 29 MB to about 3 MB. The video only loads
+  after the page is ready and is skipped on data-saver connections.
+- **Clean URLs** (`/services/` instead of Wix's `/blank-9`).
+- **Unique title and meta description** on every page, written around the searches you want to
+  rank for (marketing agency, sports marketing, football clubs, personal branding).
+- **One `<h1>` per page** and a proper heading hierarchy (the Wix version used styled paragraphs).
+- **Structured data (JSON-LD)**: Organization, Services, Person (founder), breadcrumbs. This helps
+  Google show rich results and understand who you are.
+- **Open Graph / Twitter tags and a share image**, so links look good on social media and WhatsApp.
+- **Descriptive alt text** on all images, accessible navigation, a skip link and keyboard focus styles.
+- `sitemap.xml`, `robots.txt`, favicon and web manifest.
+- Dead links from the Wix footer (Career, Partners) were removed, since broken links hurt SEO.
+
+After launch, submit `sitemap.xml` in Google Search Console.
 
 ## Preview locally
 
-Open `index.html` in a browser, or run a local server:
-
 ```bash
 python3 -m http.server 8000
-# then visit http://localhost:8000
+# then open http://localhost:8000
 ```
-
-## Before going live
-
-- Replace the placeholder case studies, stats and testimonials in `index.html` with real ones.
-- Set the real email and phone in the Contact section, and `CONTACT_EMAIL` in `script.js`.
-- Add social profile URLs in the footer (currently `#`).
-- The contact form opens the visitor's email app. For submissions straight to an inbox, connect a form service such as Formspree or Netlify Forms.
 
 ## Deploy
 
-Any static host works: GitHub Pages (Settings → Pages → deploy from this branch), Netlify, Vercel or Cloudflare Pages.
+Any static host works: Netlify, Vercel, Cloudflare Pages or GitHub Pages (a custom domain is
+needed there, because the 404 page uses root-relative paths). Then point your domain at it.
+
+## Media
+
+Images, the logo and the hero video were taken from the existing Wix site. The three photos on
+the Services page appear to be from Wix's free media library, which is licensed for use on Wix
+sites. Replace them with your own or properly licensed photos before publishing outside Wix.
