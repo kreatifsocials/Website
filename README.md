@@ -71,6 +71,5 @@ Every push to `main` republishes the site automatically, usually within a minute
 
 ## Media
 
-Images, the logo and the hero video were taken from the existing Wix site. The three photos on
-the Services page appear to be from Wix's free media library, which is licensed for use on Wix
-sites. Replace them with your own or properly licensed photos before publishing outside Wix.
+The logo, founder photo and hero video come from the original Wix site. The Services page
+icons were supplied by Kreatif.

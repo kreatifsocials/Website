@@ -227,15 +227,15 @@ services = [
     ("business", "Business", "Business marketing",
      "We help businesses build strong brands that stand out in competitive markets. Through strategic marketing, creative communication, and modern digital solutions, we increase brand visibility, attract new customers, and support sustainable business growth.",
      "Our business marketing services include targeted marketing campaigns, social media management, website development and event promotion tailored to your company's goals. We create strategies that increase brand awareness, attract new customers, strengthen your market position, and drive sustainable business growth.",
-     "business-marketing", "Two business partners shaking hands over a marketing agreement"),
+     "business-marketing", "Megaphone icon representing business marketing campaigns"),
     ("sports", "Sports marketing", "Sports marketing",
      "We recognize that sports marketing is a highly specialized field with its own unique challenges, audience, and opportunities. That's why we treat it as a dedicated area of expertise rather than just another marketing service. By combining industry knowledge with strategic marketing, we help football clubs and sports organizations attract sponsors, strengthen fan engagement, and build brands that succeed both on and off the pitch.",
      "Our sports marketing services include talent recruitment campaigns, event promotion, social media management, website development, and sponsor acquisition tailored specifically for football clubs and sports organizations. We create strategies that strengthen your club's visibility, attract valuable partners, engage supporters, and support long-term sustainable growth.",
-     "sports-marketing", "Football team huddled on the pitch of a large stadium"),
+     "sports-marketing", "Trophy icon representing sports marketing for football clubs"),
     ("personal", "Individuals", "Individuals",
      "Every personal brand deserves a unique story. Whether you're an entrepreneur, athlete, or content creator, we help you build a professional image, strengthen your online presence, and create a brand that reflects who you are and what you stand for.",
      "Our services for individuals are designed to help athletes, creators, and professionals build a strong personal brand and unlock new opportunities. From sponsorship acquisition and professional consulting to website development, technical equipment guidance, and much more, we provide tailored solutions that support your personal and professional growth.",
-     "personal-branding", "Content creator with headphones enjoying music in the city"),
+     "personal-branding", "Person icon with a star representing personal branding"),
 ]
 
 areas = "\n".join(f"""          <article id="{sid}">
