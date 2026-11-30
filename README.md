@@ -25,15 +25,20 @@ python3 tools/build.py .
 
 Styling lives in `css/style.css`, and the mobile menu and hero video logic in `js/main.js`.
 
-## Before going live: set the domain
+## Domain and hosting
 
-The site uses `https://example.com` as a placeholder in canonical URLs, social-share tags,
-structured data, `robots.txt` and `sitemap.xml`. Replace it with the real domain everywhere:
+The site is hosted on **GitHub Pages** from the `main` branch at **https://www.kreatifagency.net**.
 
-```bash
-grep -rl "https://example.com" --include='*.html' --include='*.py' --include='*.txt' --include='*.xml' . \
-  | xargs sed -i 's#https://example.com#https://www.your-domain.cz#g'
-```
+- `CNAME` tells GitHub Pages which domain to serve. Don't delete it.
+- `.nojekyll` tells GitHub to publish the files as they are, without processing them first.
+- The domain also appears in `tools/build.py` (`SITE`), `robots.txt` and `sitemap.xml`.
+
+DNS records at the domain registrar:
+
+| Host  | Type  | Value                                                                  |
+| ----- | ----- | ---------------------------------------------------------------------- |
+| `www` | CNAME | `kreatifsocials.github.io`                                             |
+| `@`   | A     | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
 
 ## What was done for SEO
 
@@ -62,8 +67,7 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Any static host works: Netlify, Vercel, Cloudflare Pages or GitHub Pages (a custom domain is
-needed there, because the 404 page uses root-relative paths). Then point your domain at it.
+Every push to `main` republishes the site automatically, usually within a minute or two.
 
 ## Media
 

@@ -2,7 +2,7 @@
 import json, sys, pathlib
 
 ROOT = pathlib.Path(sys.argv[1])
-SITE = "https://example.com"  # <-- replace with the real domain (also in robots.txt / sitemap.xml)
+SITE = "https://www.kreatifagency.net"  # if the domain changes, also update robots.txt, sitemap.xml and CNAME
 EMAIL = "kreatif.socials@gmail.com"
 PHONE = "+420 724 855 455"
 PHONE_LINK = "+420724855455"
