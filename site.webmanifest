@@ -2,7 +2,7 @@
   "name": "Kreatif",
   "short_name": "Kreatif",
   "icons": [{ "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }],
-  "theme_color": "#0a0a0a",
-  "background_color": "#0a0a0a",
+  "theme_color": "#000000",
+  "background_color": "#000000",
   "display": "browser"
 }

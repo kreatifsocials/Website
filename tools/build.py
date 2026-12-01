@@ -8,7 +8,7 @@ PHONE = "+420 724 855 455"
 PHONE_LINK = "+420724855455"
 IG = "https://www.instagram.com/kreatif_agency/"
 
-IG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>'
+IG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="#00167a" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#00167a" stroke="none"/></svg>'
 
 NAV = [("", "Home"), ("services/", "Services &amp; Solutions"), ("about/", "About us"), ("team/", "Our team")]
 
@@ -51,7 +51,7 @@ def page(path, title, description, body, *, active, schema, body_class="", prelo
   <meta name="description" content="{description}">
   <link rel="canonical" href="{url}">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="theme-color" content="#000000">
 
   <meta property="og:type" content="{og_type}">
   <meta property="og:site_name" content="Kreatif">
@@ -70,7 +70,7 @@ def page(path, title, description, body, *, active, schema, body_class="", prelo
   <link rel="manifest" href="{rel}site.webmanifest">
 
   <link rel="preload" href="{rel}assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="{rel}assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{rel}assets/fonts/open-sauce-sans-latin-400-normal.woff" as="font" type="font/woff" crossorigin>
 {preload}  <link rel="stylesheet" href="{rel}css/style.css">
 
   <script type="application/ld+json">
